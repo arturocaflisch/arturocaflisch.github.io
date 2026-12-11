@@ -1,5 +1,5 @@
 - id: "west-sicily-2026"
-  title: "West Sicily 2026"
+  title: "METIRIA - West Sicily 2026"
   events:
     - id: "metal-fest"
       date: "4 Sep 2026"
@@ -22,7 +22,7 @@
       news: false
 
 - id: "san-marino-song-contest-2026"
-  title: "San Marino Song Contest 2026"
+  title: "METIRIA - San Marino Song Contest 2026"
   events:
     - id: "san-marino-semifinals"
       date: "4 Mar 2026"
@@ -55,7 +55,7 @@
       news: false
 
 - id: "local-contests-2026"
-  title: "Local Contests 2026"
+  title: "METIRIA - Local Contests 2026"
   events:
     - id: "rumori-barocchi"
       date: "1 May 2026"
@@ -88,7 +88,7 @@
       news: false
 
 - id: "sanremo-rock-2025"
-  title: "Sanremo Rock 2025"
+  title: "METIRIA - Sanremo Rock 2025"
   events:
     - id: "sanremo-national-finals"
       date: "13 Sep 2025"
@@ -121,7 +121,7 @@
       news: "sanremo-regional"
 
 - id: "rock-festivals-2025"
-  title: "Rock Festivals 2025"
+  title: "METIRIA - Rock Festivals 2025"
   events:
     - id: "castel-rock"
       date: "1 Jun 2025"
@@ -144,7 +144,7 @@
       news: false
 
 - id: "local-contests-2024"
-  title: "Local Contests 2024"
+  title: "METIRIA - Local Contests 2024"
   events:
     - id: "promuovi-la-tua-musica"
       date: "21 Dec 2024"
