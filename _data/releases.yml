@@ -2,7 +2,8 @@
   category_title: "Singles"
   items:
     - id: "sorrow"
-      title: "Sorrow"
+      title:  <h1>Sorrow</h1>
+              <p>Metiria</p>
       main_link: "https://www.youtube.com/watch?v=A4u9jzIAPk8"
       cover_image: "/files/covers/Sorrow Cover.jpeg"
       platforms:
@@ -36,7 +37,8 @@
           icon: "fa-tidal"
 
     - id: "attention-seeker"
-      title: "Attention Seeker"
+      title:  <h1>Attention Seeker</h1>
+              <p>Metiria</p>
       main_link: "https://www.youtube.com/watch?v=A4u9jzIAPk8"
       cover_image: "/files/covers/Attention Cover.jpeg"
       platforms:
@@ -85,7 +87,8 @@
   category_title: "Playlists"
   items:
     - id: "san-marino-2026-playlist"
-      title: "San Marino Song Contest 2026"
+      title:  <h1>Sanmarino Song Contest 2026</h1>
+              <p>Metiria</p>
       main_link: "https://youtube.com/playlist?list=PLp4i8IJdXtsazxxE7vrDz8DWFFVQktbuf&si=YkJ632NtEj9hOcNB"
       cover_image: "files/covers/san_marino_cover.jpg"
       platforms:
