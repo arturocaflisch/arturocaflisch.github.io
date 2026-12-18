@@ -15,14 +15,14 @@
         - name: "YouTube Audio"
           url:  false
           icon: "fa-youtube"
-        # Spotify
-        - name: "Spotify"
-          url: "https://open.spotify.com/intl-it/track/7vsAYpOyMUUIUsRpUWvCMI"
-          icon: "fa-spotify"
         # YouTube Music
         - name: "YouTube Music"
           url: "https://music.youtube.com/watch?v=g3yjbToI8Ps"
           icon: "fa-square-youtube"
+        # Spotify
+        - name: "Spotify"
+          url: "https://open.spotify.com/intl-it/track/7vsAYpOyMUUIUsRpUWvCMI"
+          icon: "fa-spotify"
         # Apple Music
         - name: "Apple Music"
           url: "https://music.apple.com/it/album/attention-seeker-single/1881168539"
@@ -54,14 +54,14 @@
         - name: "YouTube Audio"
           url: "https://www.youtube.com/watch?v=A4u9jzIAPk8"
           icon: "fa-youtube"
-        # Spotify
-        - name: "Spotify"
-          url: "https://open.spotify.com/track/2HXpuXwTG3iekGA8hRADja"
-          icon: "fa-spotify"
         # YouTube Music
         - name: "YouTube Music"
           url: "https://music.youtube.com/playlist?list=OLAK5uy_nzcuk6SIRIpA_Fxm3h4CBHHzkWC-dSD-o"
           icon: "fa-square-youtube"
+        # Spotify
+        - name: "Spotify"
+          url: "https://open.spotify.com/track/2HXpuXwTG3iekGA8hRADja"
+          icon: "fa-spotify"
         # Apple Music
         - name: "Apple Music"
           url: "https://music.apple.com/it/album/attention-seeker-single/1881168539"
@@ -108,14 +108,14 @@
         - name: "YouTube Audio"
           url: "https://youtube.com/playlist?list=PLp4i8IJdXtsazxxE7vrDz8DWFFVQktbuf&si=YkJ632NtEj9hOcNB"
           icon: "fa-youtube"
-        # Spotify
-        - name: "Spotify"
-          url: "https://open.spotify.com/playlist/1U5k7iBRzSUkyjie6nEX5b?si=10993466b5154026"
-          icon: "fa-spotify"
         # YouTube Music
         - name: "YouTube Music"
           url: "https://music.youtube.com/playlist?list=PL01L6lGBoNb656sNpkwb0nti6ao6q10DN"
           icon: "fa-square-youtube"
+        # Spotify
+        - name: "Spotify"
+          url: "https://open.spotify.com/playlist/1U5k7iBRzSUkyjie6nEX5b?si=10993466b5154026"
+          icon: "fa-spotify"
         # YouTube Playlist
         - name: "YouTube Playlist"
           url: "https://youtube.com/playlist?list=PLp4i8IJdXtsazxxE7vrDz8DWFFVQktbuf&si=YkJ632NtEj9hOcNB"
