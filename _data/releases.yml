@@ -9,11 +9,10 @@
       platforms:
         # YouTube Video
         - name: "YouTube Video"
-          url:  false
+          url: "https://www.youtube.com/watch?v=qhEtFIWXl90"
           icon: "fa-youtube-shorts"
-           # YouTube Audio
         - name: "YouTube Audio"
-          url:  false
+          url:  "https://www.youtube.com/watch?v=g3yjbToI8Ps"
           icon: "fa-youtube"
         # YouTube Music
         - name: "YouTube Music"
@@ -25,19 +24,19 @@
           icon: "fa-spotify"
         # Apple Music
         - name: "Apple Music"
-          url: "https://music.apple.com/it/album/attention-seeker-single/1881168539"
+          url: "https://music.apple.com/it/album/sorrow-single/6807224843"
           icon: "fa-apple"
         # Amazon Music
         - name: "Amazon Music"
-          url: "https://music.amazon.it/albums/B0GQ569W7Q"
+          url: "https://music.amazon.it/albums/B0HHC7DK4B"
           icon: "fa-amazon"
         # Deezer
         - name: "Deezer"
-          url: "https://link.deezer.com/s/32GRN7Gqem7pWxDwbBxsK"
+          url: "https://www.deezer.com/en/album/1067567981"
           icon: "fa-deezer"
         # Tidal
         - name: "Tidal"
-          url: "https://tidal.com/track/502175427/u"
+          url: "https://tidal.com/album/sorrow/557238268"
           icon: "fa-tidal"
 
     - id: "attention-seeker"
@@ -72,11 +71,11 @@
           icon: "fa-amazon"
         # Deezer
         - name: "Deezer"
-          url: "https://link.deezer.com/s/32GRN7Gqem7pWxDwbBxsK"
+          url: "https://www.deezer.com/en/album/927069171"
           icon: "fa-deezer"
         # Tidal
         - name: "Tidal"
-          url: "https://tidal.com/track/502175427/u"
+          url: "https://tidal.com/album/502175426/track/502175427"
           icon: "fa-tidal"
 
 - category_id: "eps"
@@ -102,7 +101,7 @@
       platforms:
         # YouTube Video
         - name: "YouTube Video"
-          url: "https://www.youtube.com/watch?v=X7h8vdGyhMA&list=PLdC8RbGV4eeTg_nEdmNMsBG5E0jdP3KpP&index=38"
+          url: "https://www.youtube.com/playlist?list=PLdC8RbGV4eeTg_nEdmNMsBG5E0jdP3KpP"
           icon: "fa-youtube-shorts"
         # YouTube Audio
         - name: "YouTube Audio"
@@ -116,7 +115,7 @@
         - name: "Spotify"
           url: "https://open.spotify.com/playlist/1U5k7iBRzSUkyjie6nEX5b?si=10993466b5154026"
           icon: "fa-spotify"
-        # YouTube Playlist
-        - name: "YouTube Playlist"
-          url: "https://youtube.com/playlist?list=PLp4i8IJdXtsazxxE7vrDz8DWFFVQktbuf&si=YkJ632NtEj9hOcNB"
-          icon: "fa-square-youtube"
+        # Tidal
+        - name: "Tidal"
+          url: "https://tidal.com/playlist/8ca23e09-f601-49b1-8821-cc045e9d262b"
+          icon: "fa-tidal"
