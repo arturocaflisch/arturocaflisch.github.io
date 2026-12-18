@@ -10,15 +10,15 @@
         # YouTube Video
         - name: "YouTube Video"
           url:  false
-          icon: "-brands fa-youtube"
+          icon: "fa-youtube"
            # YouTube Audio
         - name: "YouTube Audio"
           url:  false
-          icon: "-brands fa-square-youtube"
+          icon: "fa-square-youtube"
         # Spotify
         - name: "Spotify"
           url: "https://open.spotify.com/intl-it/track/7vsAYpOyMUUIUsRpUWvCMI"
-          icon: "-brands fa-spotify"
+          icon: "fa-spotify"
         # YouTube Music
         - name: "YouTube Music"
           url: "https://music.youtube.com/watch?v=g3yjbToI8Ps"
@@ -26,19 +26,19 @@
         # Apple Music
         - name: "Apple Music"
           url: "https://music.apple.com/it/album/attention-seeker-single/1881168539"
-          icon: "-brands fa-apple"
+          icon: "fa-apple"
         # Amazon Music
         - name: "Amazon Music"
           url: "https://music.amazon.it/albums/B0GQ569W7Q"
-          icon: "-brands fa-amazon"
+          icon: "fa-amazon"
         # Deezer
         - name: "Deezer"
           url: "https://link.deezer.com/s/32GRN7Gqem7pWxDwbBxsK"
-          icon: "b fa-deezer"
+          icon: "fa-deezer"
         # Tidal
         - name: "Tidal"
           url: "https://tidal.com/track/502175427/u"
-          icon: "b fa-tidal"
+          icon: "fa-tidal"
 
     - id: "attention-seeker"
       title:  <h1>Attention Seeker</h1>
