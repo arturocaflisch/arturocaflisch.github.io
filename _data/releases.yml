@@ -14,7 +14,7 @@
            # YouTube Audio
         - name: "YouTube Audio"
           url:  false
-          icon: "-brands fa-square-youtube"
+          icon: "-square-youtube"
         # Spotify
         - name: "Spotify"
           url: "https://open.spotify.com/intl-it/track/7vsAYpOyMUUIUsRpUWvCMI"
