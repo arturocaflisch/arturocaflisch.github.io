@@ -46,7 +46,7 @@
       location: "Auditorium Little Tony"
       maps_url: "https://maps.app.goo.gl/wnFuJgcAk4uSpk9F9"
       pictures: "san-marino-semifinals"
-      news: false
+      news: "san-marino-semifinals"
 
     - id: "dreaming-san-marino-casting"
       date: "1 Feb 2026"
