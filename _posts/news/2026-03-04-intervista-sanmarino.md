@@ -1,6 +1,6 @@
 ---
 layout: news-single
-title: "Interviewing Metiria - Sanmarino Song Contest 2026"
+title: "Intervista ai Metiria - Sanmarino Song Contest 2026"
 tab: News
 cover_image: "files/news_pictures/Sanmarino Interview.jpg"
 source: "Sanmarino RTV"
@@ -11,26 +11,36 @@ youtube_id: "https://www.youtube.com/watch?v=ovJuutb7GUA"
 type: "news"
 ---
 
-**The band from Catania, with a sound that blends prog, pop openings, and contemporary metal, from their debut at the Benedictine Monastery to third place at Sanremo Rock and the semifinal of the San Marino Song Contest.**
+**Interviewer**: Straight from Catania to the semi-final of the Sanmarino Song Contest, here are Metiria. 
+Are you guys ready for the evening?
 
-**From the cellars of Catania to the big stages: the rise of Metiria** A sonic imprint that blends **prog influences, pop openings, and the drive of contemporary metal**. This is the hallmark of **Metiria**, a band from Catania consisting of **Aurora Amas (vocals)**, **Samuele Mangiaratti (drums)**, **Lorenzo Ragusa (bass)**, **Angelo Li Rosi (keyboards)** from Carlentini, and **Arturo Caflisch (guitar)**.
+**Aurora**: More than ready! 
 
-The group finds its **definitive line-up in 2024**, the year of their **official debut at the Benedictine Monastery**.
+**Interviewer**: So, how did your band start? 
 
-The roots of the project, however, date back a few years earlier, inside an **independent studio** built by the musicians themselves: between **intense rehearsals** and **late-night experimentations**, a **precise identity** takes shape, the result of **research** and **targeted influences**.
+**Aurora**: Our band was born in 2024 from an idea of Arturo, Lorenzo and Samuele, who are the three founders.
+After little time I joined them and finally Angelo joined us too. 
+The project took form on the idea of making music, creating unreleased songs and therefore expressing ourselves through composition. 
+From this idea we started composing in Arturo's studio which became our personal office. 
+There we started writing various songs including our debut song called "Sorrow", a piece that we presented at Sanremo Rock and won the third place on the national podium. 
+Tonight we're bringing you "Attention Seeker" which is one of our favorite songs. 
 
-**The first live shows** take place in **local venues across the province**, between **contests and small theaters**, essential steps to **refine their chemistry and stage presence**.
+**Interviewer**: Very good! You went from Catania to Sanmarino and it was a long journey for sure. But you're aiming even higher since the dream remains Eurovision?
 
-Little by little, the **horizon expands beyond regional borders**, giving substance to steady growth.
+**Aurora**: Yes, the dream remains Eurovision. By the way, that's also why we're here: not just to make ourselves known. Of course, this international context is incredibly beautiful so, regardless of everything, we are happy with the result of being here. 
+The journey has also been a bit hard because we came by car. It has been a good 16 hours trip with many stops that made us arrive very tired.  But that's fine with us. 
 
-The turning point comes with **Sanremo Rock**: after passing the regional and interregional selections, **Metiria** land in the **Grand Final on the stage of the Ariston Theater**, securing **third place overall**.
+**Interviewer**: Very good! Since you are all true Catanese, I ask the question of questions: arancino or arancina? 
 
-A result that counts as both an **artistic recognition** and a powerful **driver of visibility**.
+**All Metiria's members except Lorenzo**: Obviously arancino!!!
 
-In the wake of that experience, the group is offered the chance to participate in the **San Marino Song Contest**: out of **over 800 candidates** at the castings, the five manage to make it into the **top 240**, accessing the **Stage & Live Academy** phase and competing against artists from all over Italy and abroad.
+**Lorenzo**: No, in my opinion an asterisk should be placed at the end. 
 
-Today **Metiria** have been selected for the **first semifinal**, broadcast **live on Rtv San Marino on March 4th**: they are among the **20 chosen names**, out of **40 in the competition**, battling for access to the grand final.
+**Arturo**: He's the inclusive one hihi!
 
-A journey built with **determination**, born in the **heart of Catania** and matured without shortcuts, supported by **daily work**, **discipline**, and a **clear musical vision**.
+**Aurora**: He's out of the band haha! 
+We are not from Palermo so for us it's arancino. 
 
+**Interviewer**: Oh, okay. He is not from Palermo but he is still a bit of an intruder. Good luck guys!
 
+**All members of Metiria**: Thank you so much!
