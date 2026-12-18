@@ -146,7 +146,7 @@
       pictures: "/pictures.html"
       news: false
 
-    - id: "Saturn-and-Metiria-Live"
+    - id: "saturn-and-metiria-live"
       date: "9 Apr 2025"
       venue: "The Saturn & Metiria Live"
       stage: false
@@ -154,7 +154,7 @@
       city: "Catania, Italy"
       location: "Teatro Coppola - Teatro Dei Cittadini"
       maps_url: "https://maps.app.goo.gl/7s5jUxXdVppVVjj9A"
-      pictures: "Saturn-and-Metiria-Live"
+      pictures: "saturn-and-metiria-live"
       news: false
 
 - id: "local-contests-2024"
