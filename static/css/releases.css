@@ -43,6 +43,25 @@
     transition: height 0.8s cubic-bezier(0.25, 1, 0.5, 1);
 }
 
+/* Item title */
+.item-title {
+    display: block; 
+    max-width: 250px;
+    margin: 0 auto; 
+    font-size: 1.5rem; 
+    line-height: 1.2;
+}
+
+/* Item band lo vorrei blu mannaggia */
+.item-band {
+    color: var(--hover-link-color);
+    display: block; 
+    max-width: 250px;
+    margin: 0 auto; 
+    font-size: 1.5rem; 
+    line-height: 1.2;
+}
+
 /* Cover image */
 .release-cover-img {
     max-width: 250px;
