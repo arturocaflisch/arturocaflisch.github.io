@@ -34,11 +34,11 @@
         # Deezer
         - name: "Deezer"
           url: "https://link.deezer.com/s/32GRN7Gqem7pWxDwbBxsK"
-          icon: "-brands fa-deezer"
+          icon: "b fa-deezer"
         # Tidal
         - name: "Tidal"
           url: "https://tidal.com/track/502175427/u"
-          icon: "-brands fa-tidal"
+          icon: "b fa-tidal"
 
     - id: "attention-seeker"
       title:  <h1>Attention Seeker</h1>
