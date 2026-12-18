@@ -22,7 +22,7 @@
         # YouTube Music
         - name: "YouTube Music"
           url: "https://music.youtube.com/watch?v=g3yjbToI8Ps"
-          icon: "fa-solid fa-circle-play"
+          icon: "fa-circle-play"
         # Apple Music
         - name: "Apple Music"
           url: "https://music.apple.com/it/album/attention-seeker-single/1881168539"
