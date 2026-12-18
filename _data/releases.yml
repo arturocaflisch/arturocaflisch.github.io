@@ -10,11 +10,11 @@
         # YouTube Video
         - name: "YouTube Video"
           url:  false
-          icon: "fa-youtube"
+          icon: "fa-youtube-shorts"
            # YouTube Audio
         - name: "YouTube Audio"
           url:  false
-          icon: "fa-square-youtube"
+          icon: "fa-youtube"
         # Spotify
         - name: "Spotify"
           url: "https://open.spotify.com/intl-it/track/7vsAYpOyMUUIUsRpUWvCMI"
@@ -22,7 +22,7 @@
         # YouTube Music
         - name: "YouTube Music"
           url: "https://music.youtube.com/watch?v=g3yjbToI8Ps"
-          icon: "-solid fa-circle-play"
+          icon: "fa-square-youtube"
         # Apple Music
         - name: "Apple Music"
           url: "https://music.apple.com/it/album/attention-seeker-single/1881168539"
@@ -49,11 +49,11 @@
         # YouTube Video
         - name: "YouTube Video"
           url: "https://www.youtube.com/watch?v=A4u9jzIAPk8"
-          icon: "fa-youtube"
+          icon: "fa-youtube-shorts"
         # YouTube Audio
         - name: "YouTube Audio"
           url: "https://www.youtube.com/watch?v=A4u9jzIAPk8"
-          icon: "fa-square-youtube"
+          icon: "fa-youtube"
         # Spotify
         - name: "Spotify"
           url: "https://open.spotify.com/track/2HXpuXwTG3iekGA8hRADja"
@@ -61,7 +61,7 @@
         # YouTube Music
         - name: "YouTube Music"
           url: "https://music.youtube.com/playlist?list=OLAK5uy_nzcuk6SIRIpA_Fxm3h4CBHHzkWC-dSD-o"
-          icon: "fa-solid fa-circle-play"
+          icon: "fa-square-youtube"
         # Apple Music
         - name: "Apple Music"
           url: "https://music.apple.com/it/album/attention-seeker-single/1881168539"
@@ -103,11 +103,11 @@
         # YouTube Video
         - name: "YouTube Video"
           url: "https://www.youtube.com/watch?v=X7h8vdGyhMA&list=PLdC8RbGV4eeTg_nEdmNMsBG5E0jdP3KpP&index=38"
-          icon: "fa-youtube"
+          icon: "fa-youtube-shorts"
         # YouTube Audio
         - name: "YouTube Audio"
           url: "https://youtube.com/playlist?list=PLp4i8IJdXtsazxxE7vrDz8DWFFVQktbuf&si=YkJ632NtEj9hOcNB"
-          icon: "fa-square-youtube"
+          icon: "fa-youtube"
         # Spotify
         - name: "Spotify"
           url: "https://open.spotify.com/playlist/1U5k7iBRzSUkyjie6nEX5b?si=10993466b5154026"
@@ -115,7 +115,7 @@
         # YouTube Music
         - name: "YouTube Music"
           url: "https://music.youtube.com/playlist?list=PL01L6lGBoNb656sNpkwb0nti6ao6q10DN"
-          icon: "fa-solid fa-circle-play"
+          icon: "fa-square-youtube"
         # YouTube Playlist
         - name: "YouTube Playlist"
           url: "https://youtube.com/playlist?list=PLp4i8IJdXtsazxxE7vrDz8DWFFVQktbuf&si=YkJ632NtEj9hOcNB"
