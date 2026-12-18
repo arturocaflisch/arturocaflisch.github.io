@@ -3,7 +3,7 @@
   items:
     - id: "sorrow"
       title:  <h1>Sorrow</h1>
-      author: <p>Metiria</p>
+      band: <p>Metiria</p>
       main_link: "https://www.youtube.com/watch?v=A4u9jzIAPk8"
       cover_image: "/files/covers/Sorrow Cover.jpeg"
       platforms:
@@ -38,7 +38,7 @@
 
     - id: "attention-seeker"
       title:  <h1>Attention Seeker</h1>
-      author: <p>Metiria</p>
+      band: <p>Metiria</p>
       main_link: "https://www.youtube.com/watch?v=A4u9jzIAPk8"
       cover_image: "/files/covers/Attention Cover.jpeg"
       platforms:
@@ -88,7 +88,7 @@
   items:
     - id: "san-marino-2026-playlist"
       title:  <h1>Sanmarino Song Contest 2026</h1>
-      author: <p>Metiria</p>
+      band: <p>Metiria</p>
       main_link: "https://youtube.com/playlist?list=PLp4i8IJdXtsazxxE7vrDz8DWFFVQktbuf&si=YkJ632NtEj9hOcNB"
       cover_image: "files/covers/san_marino_cover.jpg"
       platforms:

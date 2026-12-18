@@ -1,10 +1,11 @@
 - id: "west-sicily-2026"
-  title: "Metiria - West Sicily 2026"
+  title: "West Sicily 2026"
   events:
     - id: "metal-fest"
       date: "4 Sep 2026"
       venue: "Metal Fest"
       stage: false
+      band: "Metiria"
       city: "Belpasso, Italy"
       location: "Parco Urbano di Belpasso"
       maps_url: "https://maps.app.goo.gl/XMbjRabTpgP99Mao9"
@@ -15,6 +16,7 @@
       date: "21 Ago 2026"
       venue: "Music Contest"
       stage: false
+      band: "Metiria"
       city: "Sant'Angelo di Brolo, Italy"
       location: "Museo degli Angeli"
       maps_url: "https://maps.app.goo.gl/HsU8Upbc5fvmJ7776"
@@ -22,12 +24,13 @@
       news: false
 
 - id: "san-marino-song-contest-2026"
-  title: "Metiria - San Marino Song Contest 2026"
+  title: "San Marino Song Contest 2026"
   events:
     - id: "san-marino-semifinals"
       date: "4 Mar 2026"
       venue: "San Marino Song Contest"
       stage: "Semifinals"
+      band: "Metiria"
       city: "San Marino, San Marino"
       location: "Teatro Nuovo"
       maps_url: "https://maps.app.goo.gl/reBuXg7GseZpxQzSA"
@@ -38,6 +41,7 @@
       date: "14 Feb 2026"
       venue: "Dreaming San Marino Song Contest"
       stage: "Stage & Live Academy"
+      band: "Metiria"
       city: "Serravalle, San Marino"
       location: "Auditorium Little Tony"
       maps_url: "https://maps.app.goo.gl/wnFuJgcAk4uSpk9F9"
@@ -48,6 +52,7 @@
       date: "1 Feb 2026"
       venue: "Dreaming San Marino Song Contest"
       stage: "Casting"
+      band: "Metiria"
       city: "Falciano, San Marino"
       location: "San Marino Outlet Experience"
       maps_url: "https://maps.app.goo.gl/1jMPmpoJJoMgo5hH9"
@@ -55,12 +60,13 @@
       news: false
 
 - id: "local-contests-2026"
-  title: "Metiria - Local Contests 2026"
+  title: "Local Contests 2026"
   events:
     - id: "rumori-barocchi"
       date: "1 May 2026"
       venue: "Rumori Barocchi"
       stage: false
+      band: "Metiria"
       city: "Acireale, Italy"
       location: "Piazza Giuseppe Garibaldi"
       maps_url: "https://maps.app.goo.gl/mYgL7CCgNYFNHJcr6"
@@ -71,6 +77,7 @@
       date: "28 Oct 2025"
       venue: "Disummer"
       stage: false
+      band: "Metiria"
       city: "Catania, Italy"
       location: "Palazzo della cultura"
       maps_url: "https://maps.app.goo.gl/gVZ8KvWUXGbyVe3r5"
@@ -81,6 +88,7 @@
       date: "28 Sep 2025"
       venue: "Risuoni"
       stage: false
+      band: "Metiria"
       city: "Trecastagni, Italy"
       location: "Spazio Artistico Corso Europa 70"
       maps_url: "https://maps.app.goo.gl/vJDd5FCSAQmj1eVs6"
@@ -88,12 +96,13 @@
       news: false
 
 - id: "sanremo-rock-2025"
-  title: "Metiria - Sanremo Rock 2025"
+  title: "Sanremo Rock 2025"
   events:
     - id: "sanremo-national-finals"
       date: "13 Sep 2025"
       venue: "Sanremo Rock"
       stage: "Finals"
+      band: "Metiria"
       city: "Sanremo, Italy"
       location: "Teatro Ariston"
       maps_url: "https://maps.app.goo.gl/AyCb4j5U4qgpktzX8"
@@ -104,6 +113,7 @@
       date: "2 Aug 2025"
       venue: "Sanremo Rock"
       stage: "Round"
+      band: "Metiria"
       city: "Noto, Italy"
       location: "Cattedrale di San Nicolò"
       maps_url: "https://maps.app.goo.gl/hWr8bz5tbxLbmW4w8"
@@ -114,6 +124,7 @@
       date: "1 Aug 2025"
       venue: "Sanremo Rock"
       stage: "Selection"
+      band: "Metiria"
       city: "Noto, Italy"
       location: "Cattedrale di San Nicolò"
       maps_url: "https://maps.app.goo.gl/hWr8bz5tbxLbmW4w8"
@@ -121,12 +132,14 @@
       news: "sanremo-regional"
 
 - id: "rock-festivals-2025"
-  title: "Metiria - Rock Festivals 2025"
+  title: "Rock Festivals 2025"
+  band:  "[ Metiria ]"
   events:
     - id: "castel-rock"
       date: "1 Jun 2025"
       venue: "Castel Rock"
       stage: false
+      band: "Metiria"
       city: "Castelmola, Italy"
       location: "Piazza S.Antonio"
       maps_url: "https://maps.app.goo.gl/yZwDKqH7MVKQUpeU7"
@@ -137,6 +150,7 @@
       date: "9 Apr 2025"
       venue: "The Saturn & Metiria Live"
       stage: false
+      band: "Metiria"
       city: "Catania, Italy"
       location: "Teatro Coppola - Teatro Dei Cittadini"
       maps_url: "https://maps.app.goo.gl/7s5jUxXdVppVVjj9A"
@@ -144,12 +158,13 @@
       news: false
 
 - id: "local-contests-2024"
-  title: "Metiria - Local Contests 2024"
+  title: "Local Contests 2024"
   events:
     - id: "promuovi-la-tua-musica"
       date: "21 Dec 2024"
       venue: "Promuovi la tua musica"
       stage: false
+      band: "Metiria"
       city: "Matera, Italy"
       location: "Auditorium R. Gervasio"
       maps_url: "https://maps.app.goo.gl/rzUYQ8MGdkSpc1Ww7"
@@ -160,6 +175,7 @@
       date: "28 Oct 2024"
       venue: "Disummer"
       stage: false
+      band: "Metiria"
       city: "Catania, Italy"
       location: "Monastero dei Benedettini"
       maps_url: "https://maps.app.goo.gl/qouDv2f536heJ8zF7"

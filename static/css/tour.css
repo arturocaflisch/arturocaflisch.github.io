@@ -153,6 +153,13 @@
     margin-top: 0.2rem;
     font-weight: 500;
 }
+.tour-band {
+    color: var(--hover-link-color); 
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-bottom: 0.8rem;
+    letter-spacing: 1px;
+}
 .tour-location {
     font-size: 0.9rem;
     color: var(--main-color);

@@ -40,6 +40,9 @@ custom_js: tour.js
                                     {% endif %}
                                 </h3>
                                 
+                                <!-- Band -->
+                                <div class="tour-band">{{ event.band }}</div>
+
                                 <!-- Maps position -->
                                 <a href="{{ event.maps_url | relative_url }}" target="_blank" rel="noopener noreferrer" class="tour-map-link" title="Apri in Google Maps">
                                     <span class="tour-city"><i class="fas fa-map-marker-alt"></i> {{ event.city }}</span>
