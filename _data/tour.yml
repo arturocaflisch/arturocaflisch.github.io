@@ -20,7 +20,7 @@
       city: "Sant'Angelo di Brolo, Italy"
       location: "Museo degli Angeli"
       maps_url: "https://maps.app.goo.gl/HsU8Upbc5fvmJ7776"
-      pictures: false
+      pictures: "music-contest"
       news: false
 
 - id: "san-marino-song-contest-2026"
@@ -117,7 +117,7 @@
       city: "Noto, Italy"
       location: "Cattedrale di San Nicolò"
       maps_url: "https://maps.app.goo.gl/hWr8bz5tbxLbmW4w8"
-      pictures: "sanremo-rock-2025"
+      pictures: "sanremo-interregional"
       news: false
 
     - id: "sanremo-regional"
@@ -128,7 +128,7 @@
       city: "Noto, Italy"
       location: "Cattedrale di San Nicolò"
       maps_url: "https://maps.app.goo.gl/hWr8bz5tbxLbmW4w8"
-      pictures: "sanremo-rock-2025"
+      pictures: false
       news: "sanremo-regional"
 
 - id: "rock-festivals-2025"
@@ -143,7 +143,7 @@
       city: "Castelmola, Italy"
       location: "Piazza S.Antonio"
       maps_url: "https://maps.app.goo.gl/yZwDKqH7MVKQUpeU7"
-      pictures: "/pictures.html"
+      pictures: "castel-rock"
       news: false
 
     - id: "saturn-and-metiria-live"
@@ -154,7 +154,7 @@
       city: "Catania, Italy"
       location: "Teatro Coppola - Teatro Dei Cittadini"
       maps_url: "https://maps.app.goo.gl/7s5jUxXdVppVVjj9A"
-      pictures: "saturn-and-metiria-live"
+      pictures: false
       news: false
 
 - id: "local-contests-2024"
