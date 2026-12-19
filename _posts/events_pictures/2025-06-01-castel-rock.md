@@ -1,6 +1,6 @@
 ---
 layout: gallery-pictures
-event_id: "castel-rock"
+event_id: saturn-and-metiria-live
 type: "pictures"
-cover_image: "files/events_pictures/castel-rock/Teatro Coppola - Metiria - Arturo Caflisch 1.jpg"
+cover_image: "files/events_pictures/saturn-and-metiria-live/Teatro Coppola - Metiria - Arturo Caflisch 1.jpg"
 ---

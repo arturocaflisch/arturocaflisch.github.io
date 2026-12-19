@@ -1,17 +1,6 @@
 - id: "west-sicily-2026"
   title: "West Sicily 2026"
   events:
-    - id: "metal-fest"
-      date: "4 Sep 2026"
-      venue: "Metal Fest"
-      stage: false
-      band: "Metiria"
-      city: "Belpasso, Italy"
-      location: "Parco Urbano di Belpasso"
-      maps_url: "https://maps.app.goo.gl/XMbjRabTpgP99Mao9"
-      pictures: false
-      news: false
-
     - id: "music-contest"
       date: "21 Ago 2026"
       venue: "Music Contest"
@@ -143,7 +132,7 @@
       city: "Castelmola, Italy"
       location: "Piazza S.Antonio"
       maps_url: "https://maps.app.goo.gl/yZwDKqH7MVKQUpeU7"
-      pictures: "castel-rock"
+      pictures: false
       news: false
 
     - id: "saturn-and-metiria-live"
@@ -154,7 +143,7 @@
       city: "Catania, Italy"
       location: "Teatro Coppola - Teatro Dei Cittadini"
       maps_url: "https://maps.app.goo.gl/7s5jUxXdVppVVjj9A"
-      pictures: false
+      pictures: "saturn-and-metiria-live"
       news: false
 
 - id: "local-contests-2024"
