@@ -6,7 +6,7 @@ cover_image: "files/news_pictures/Sanmarino Interview.jpg"
 source: "Sanmarino RTV"
 author: false
 source_url: "https://www.youtube.com/watch?v=ovJuutb7GUA"
-news_id: "san-marino-semifinals"
+news_id: "san-marino-2026"
 youtube_id: "https://www.youtube.com/watch?v=ovJuutb7GUA"
 type: "news"
 ---
