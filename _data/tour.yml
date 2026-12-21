@@ -70,7 +70,7 @@
       city: "Acireale, Italy"
       location: "Piazza Giuseppe Garibaldi"
       maps_url: "https://maps.app.goo.gl/mYgL7CCgNYFNHJcr6"
-      pictures: false
+      pictures: "shooting-feclab"
       news: false
 
     - id: "disummer-2025"
