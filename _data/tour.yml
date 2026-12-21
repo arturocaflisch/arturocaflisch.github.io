@@ -45,7 +45,7 @@
       city: "Serravalle, San Marino"
       location: "Auditorium Little Tony"
       maps_url: "https://maps.app.goo.gl/wnFuJgcAk4uSpk9F9"
-      pictures: false
+      pictures: "dreaming-san-marino-stage"
       news: "san-marino-semifinals"
 
     - id: "dreaming-san-marino-casting"
@@ -56,7 +56,7 @@
       city: "Falciano, San Marino"
       location: "San Marino Outlet Experience"
       maps_url: "https://maps.app.goo.gl/1jMPmpoJJoMgo5hH9"
-      pictures: "dreaming-san-marino-casting"
+      pictures: false
       news: false
 
 - id: "local-contests-2026"
