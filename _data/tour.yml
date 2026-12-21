@@ -12,6 +12,17 @@
       pictures: "music-contest"
       news: false
 
+    - id: "rumori-barocchi"
+      date: "1 May 2026"
+      venue: "Rumori Barocchi"
+      stage: "Final"
+      band: "Metiria"
+      city: "Acireale, Italy"
+      location: "Piazza Duomo"
+      maps_url: "https://maps.app.goo.gl/hgbY4nFWThqTuWbr6?g_st=iwb"
+      pictures: "rumori-barocchi"
+      news: false
+
 - id: "san-marino-song-contest-2026"
   title: "San Marino Song Contest 2026"
   events:
@@ -34,7 +45,7 @@
       city: "Serravalle, San Marino"
       location: "Auditorium Little Tony"
       maps_url: "https://maps.app.goo.gl/wnFuJgcAk4uSpk9F9"
-      pictures: "san-marino-semifinals"
+      pictures: false
       news: "san-marino-semifinals"
 
     - id: "dreaming-san-marino-casting"
@@ -45,21 +56,21 @@
       city: "Falciano, San Marino"
       location: "San Marino Outlet Experience"
       maps_url: "https://maps.app.goo.gl/1jMPmpoJJoMgo5hH9"
-      pictures: "san-marino-semifinals"
+      pictures: false
       news: false
 
 - id: "local-contests-2026"
   title: "Local Contests 2026"
   events:
     - id: "rumori-barocchi"
-      date: "1 May 2026"
+      date: "26 Feb 2026"
       venue: "Rumori Barocchi"
-      stage: false
+      stage: "Selection"
       band: "Metiria"
       city: "Acireale, Italy"
       location: "Piazza Giuseppe Garibaldi"
       maps_url: "https://maps.app.goo.gl/mYgL7CCgNYFNHJcr6"
-      pictures: "rumori-barocchi"
+      pictures: false
       news: false
 
     - id: "disummer-2025"
