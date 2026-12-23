@@ -132,4 +132,4 @@
         # PDF
         - name: "PDF"
           url: "files/articles/Arturo Caflisch - Ragioni Semiotiche del Successo del Metodo Kodaly.pdf"
-          icon: "fa-solid fa-file-pdf"
+          icon: "fa-file-pdf"
