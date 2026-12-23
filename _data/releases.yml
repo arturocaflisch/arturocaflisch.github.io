@@ -119,3 +119,17 @@
         - name: "Tidal"
           url: "https://tidal.com/playlist/8ca23e09-f601-49b1-8821-cc045e9d262b"
           icon: "fa-tidal"
+
+- category_id: "articles"
+  category_title: "Articles"
+  items:
+    - id: "Semiotic reasons for the success of Kodaly's method"
+      title:  <h1>Semiotic reasons for the success of Kodaly's method</h1>
+      band:   Arturo Caflisch
+      main_link: "files/articles/Arturo Caflisch - Ragioni Semiotiche del Successo del Metodo Kodaly.pdf"
+      cover_image: "files/covers/kodaly.jpg"
+      platforms:
+        # PDF
+        - name: "PDF"
+          url: "files/articles/Arturo Caflisch - Ragioni Semiotiche del Successo del Metodo Kodaly.pdf"
+          icon: "fa-solid fa-file-pdf"
