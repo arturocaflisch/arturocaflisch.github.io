@@ -60,7 +60,7 @@
       news: false
 
 - id: "local-contests-2026"
-  title: "Local Contests 2026"
+  title: "Local Contests 2025-2026"
   events:
     - id: "rumori-barocchi"
       date: "26 Feb 2026"
@@ -84,15 +84,15 @@
       pictures: "disummer-2025"
       news: false
 
-    - id: "risuoni"
+    - id: "risuoni-2025"
       date: "28 Sep 2025"
       venue: "Risuoni"
       stage: false
-      band: "Metiria"
+      band: "Metiria & Etnapop 2.0"
       city: "Trecastagni, Italy"
       location: "Spazio Artistico Corso Europa 70"
       maps_url: "https://maps.app.goo.gl/vJDd5FCSAQmj1eVs6"
-      pictures: "risuoni"
+      pictures: "risuoni-2025"
       news: false
 
 - id: "sanremo-rock-2025"
@@ -133,7 +133,6 @@
 
 - id: "rock-festivals-2025"
   title: "Rock Festivals 2025"
-  band:  "[ Metiria ]"
   events:
     - id: "castel-rock"
       date: "1 Jun 2025"
@@ -182,16 +181,63 @@
       pictures: "disummer-2024"
       news: false
 
+    - id: "risuoni-2024"
+      date: "07 Sep 2024"
+      venue: "Risuoni"
+      stage: Finals
+      band: "Etnapop 2.0"
+      city: "Belpasso, Italy"
+      location: "Arena Caudullo"
+      maps_url: "https://maps.app.goo.gl/Ur9HawKMX2EyJoLW8?g_st=iwb"
+      pictures: "risuoni-2024"
+      news: false
+
+    - id: "risuoni-round-2024"
+      date: "31 Ago 2024"
+      venue: "Risuoni"
+      stage: Round
+      band: "Etnapop 2.0"
+      city: "Belpasso, Italy"
+      location: "Arena Caudullo"
+      maps_url: "https://maps.app.goo.gl/Ur9HawKMX2EyJoLW8?g_st=iwb"
+      pictures: false
+      news: false
+
+- id: "social-events-2022"
+  title: "Social Events 2022"
+  events:
+    - id: "ex-empire"
+      date: "22 Dec 2022"
+      venue: "Festival dell'Antimafia Sociale - I Cento Balli!"
+      stage: false
+      band: "Asphyxia"
+      city: "Catania, Italy"
+      location: "Ex Empire - Via Zolfatai"
+      maps_url: "https://maps.app.goo.gl/xzgd8A6rx3qxi2NT6?g_st=iwb"
+      pictures: "ex-empire"
+      news: "ex-empire"
+
+    - id: "zafferana"
+      date: "22 Oct 2022"
+      venue: "Funky Souls & Asphyxia Live"
+      stage: false
+      band: "Asphyxia"
+      city: "Zafferana Etnea, Italy"
+      location: Parco Extraurbano
+      maps_url: "https://maps.app.goo.gl/wFqLx5NH1yno7hZg8?g_st=iwb"
+      pictures: false
+      news: false
+
 - id: "local-gigs-2020"
   title: "Local Gigs 2020"
   events:
-    - id: "Buona Music Fest"
+    - id: "buona-music-fest"
       date: "22 Ago 2020"
-      venue: "Bacù"
+      venue: "Buona Music Fest"
       stage: false
       band: "Gli Ufficio"
       city: "San Giovanni La Punta, Italy"
-      location: "Parco Commerciale i Portali"
+      location: "Bacù - Parco Commerciale i Portali"
       maps_url: "https://maps.app.goo.gl/inB47HhTZFXrei4i7?g_st=iwb"
       pictures: "buona-music-fest"
       news: false
