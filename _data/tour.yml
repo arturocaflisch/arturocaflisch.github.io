@@ -181,3 +181,17 @@
       maps_url: "https://maps.app.goo.gl/qouDv2f536heJ8zF7"
       pictures: "disummer-2024"
       news: false
+
+- id: "local-gigs-2020"
+  title: "Local Gigs 2020"
+  events:
+    - id: "Buona Music Fest"
+      date: "22 Ago 2020"
+      venue: "Bacù"
+      stage: false
+      band: "Gli Ufficio"
+      city: "San Giovanni La Punta, Italy"
+      location: "Parco Commerciale i Portali"
+      maps_url: "https://maps.app.goo.gl/inB47HhTZFXrei4i7?g_st=iwb"
+      pictures: "buona-music-fest"
+      news: false
