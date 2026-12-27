@@ -23,6 +23,17 @@
       pictures: "rumori-barocchi"
       news: false
 
+    - id: "rumori-barocchi"
+      date: "15 Feb 2026"
+      venue: "Rumori Barocchi"
+      stage: "Selection"
+      band: "Metiria"
+      city: "Acireale, Italy"
+      location: "Piazza Giuseppe Garibaldi"
+      maps_url: "https://maps.app.goo.gl/mYgL7CCgNYFNHJcr6"
+      pictures: "shooting-feclab"
+      news: false
+
 - id: "san-marino-song-contest-2026"
   title: "San Marino Song Contest 2026"
   events:
@@ -62,17 +73,7 @@
 - id: "local-contests-2026"
   title: "Local Contests 2025-2026"
   events:
-    - id: "rumori-barocchi"
-      date: "15 Feb 2026"
-      venue: "Rumori Barocchi"
-      stage: "Selection"
-      band: "Metiria"
-      city: "Acireale, Italy"
-      location: "Piazza Giuseppe Garibaldi"
-      maps_url: "https://maps.app.goo.gl/mYgL7CCgNYFNHJcr6"
-      pictures: "shooting-feclab"
-      news: false
-
+   
     - id: "disummer-2025"
       date: "28 Oct 2025"
       venue: "Disummer"
@@ -86,13 +87,24 @@
 
     - id: "risuoni-2025"
       date: "28 Sep 2025"
-      venue: "Risuoni"
-      stage: false
+      venue: "Risuoni - Originals"
+      stage: Finals
       band: "Metiria & Etnapop 2.0"
       city: "Trecastagni, Italy"
       location: "Spazio Artistico Corso Europa 70"
       maps_url: "https://maps.app.goo.gl/vJDd5FCSAQmj1eVs6"
       pictures: "risuoni-2025"
+      news: false
+
+    - id: "risuoni-2025"
+      date: "27 Sep 2025"
+      venue: "Risuoni - Originals"
+      stage: Round
+      band: "Metiria & Etnapop 2.0"
+      city: "Trecastagni, Italy"
+      location: "Spazio Artistico Corso Europa 70"
+      maps_url: "https://maps.app.goo.gl/vJDd5FCSAQmj1eVs6"
+      pictures: false
       news: false
 
 - id: "sanremo-rock-2025"
@@ -156,8 +168,8 @@
       pictures: "saturn-and-metiria-live"
       news: false
 
-- id: "local-contests-2024"
-  title: "Local Contests 2024"
+- id: "south-italy-2024"
+  title: "South Italy 2024"
   events:
     - id: "promuovi-la-tua-musica"
       date: "21 Dec 2024"
@@ -171,7 +183,7 @@
       news: "promuovi-la-tua-musica"
 
     - id: "disummer-2024"
-      date: "28 Oct 2024"
+      date: "05 Oct 2024"
       venue: "Disummer"
       stage: false
       band: "Metiria"
@@ -181,9 +193,13 @@
       pictures: "disummer-2024"
       news: false
 
+- id: "local-contests-2024"
+  title: "Local Contests 2024"
+  events:
+
     - id: "risuoni-2024"
       date: "07 Sep 2024"
-      venue: "Risuoni"
+      venue: "Risuoni - Originals"
       stage: Finals
       band: "Etnapop 2.0"
       city: "Belpasso, Italy"
@@ -193,8 +209,8 @@
       news: false
 
     - id: "risuoni-round-2024"
-      date: "31 Ago 2024"
-      venue: "Risuoni"
+      date: "03 Sept 2024"
+      venue: "Risuoni - Tributes"
       stage: Round
       band: "Etnapop 2.0"
       city: "Belpasso, Italy"
@@ -203,20 +219,84 @@
       pictures: false
       news: false
 
-- id: "catania-province-2023"
-  title: "Catania & Province 2023"
-  events:
 
-    - id: "orpheus"
-      date: "23 Apr 2023"
-      venue: "Orpheus"
-      stage: false
+    - id: "risuoni-round-2024"
+      date: "31 Ago 2024"
+      venue: "Risuoni - Originals"
+      stage: Round
       band: "Etnapop 2.0"
-      city: "Paternò, Italy"
-      location: "Orpheus"
-      maps_url: "https://maps.app.goo.gl/inB47HhTZFXrei4i7?g_st=iwb"
+      city: "Belpasso, Italy"
+      location: "Arena Caudullo"
+      maps_url: "https://maps.app.goo.gl/Ur9HawKMX2EyJoLW8?g_st=iwb"
       pictures: false
       news: false
+
+- id: "associations-2023"
+  title: "Associations 2023"
+  events:
+
+    - id: "casa-del-popolo"
+      date: "23 feb 2024"
+      venue: "Casa del Popolo Colapesce"
+      stage: false
+      band: "Etnapop 2.0"
+      city: "Catania, Italy"
+      location: "Via Giuseppe Garibaldi 106"
+      maps_url: "https://maps.app.goo.gl/fLnDkkFkoS3dhNzf8?g_st=iwb"
+      pictures: false
+      news: false
+
+    - id: "circolo-svizzero"
+      date: "13 Oct 2023"
+      venue: "Circolo Svizzero"
+      stage: false
+      band: "Etnapop 2.0"
+      city: "Catania, Italy"
+      location: "Via Renato Imbriani 32"
+      maps_url: "https://maps.app.goo.gl/maNpYvCdvT2nyFMm8?g_st=iwb"
+      pictures: false
+      news: false
+
+- id: "etna-villages-2023"
+  title: "Etna Villages 2023"
+  events:
+
+    - id: "ottobrata-2023"
+      date: "01 Oct 2023"
+      venue: "Ottobrata di Zafferana"
+      stage: false
+      band: "Etnapop 2.0"
+      city: "Zafferana Etnea, Italy"
+      location: "Parco Comunale"
+      maps_url: "https://maps.app.goo.gl/2SMGbTumgERHAJvb9?g_st=iwb"
+      pictures: false
+      news: false
+
+    - id: "pedara-2023"
+      date: "26 Aug 2023"
+      venue: "Festa della Musica di Pedara"
+      stage: false
+      band: "Etnapop 2.0"
+      city: "Pedara, Italy"
+      location: "Basilica di Santa Caterina Alessandrina"
+      maps_url: "https://maps.app.goo.gl/h7xr1EAGES1Ce9AD7?g_st=iwb"
+      pictures: false
+      news: false
+
+    - id: "risuoni-round-2023"
+      date: "07 Jul 2023"
+      venue: "Risuoni - Tributes"
+      stage: Round
+      band: "Etnapop 2.0"
+      city: "San Giovanni La Punta, Italy"
+      location: "Forum Le Zagare"
+      maps_url: "https://maps.app.goo.gl/oMgKuzYxxTmadzKa9?g_st=iwb"
+      pictures: false
+      news: false
+
+- id: "catania-province-2023"
+  title: "Catania & Province 2023 - 2024"
+  events:
 
     - id: "sieben-birreria"
       date: "29 Mar 2023"
@@ -228,9 +308,9 @@
       maps_url: "https://maps.app.goo.gl/wpszE4xPuUvQuxtA6?g_st=iwb"
       pictures: "sieben-birreria"
       news: false
-    
+
     - id: "sketch-urban-cafe"
-      date: "29 Mar 2023"
+      date: "02 Feb 2023"
       venue: "Sketch Urban Cafè"
       stage: false
       band: "Asphyxia"
@@ -240,9 +320,73 @@
       pictures: "sketch-urban-cafe"
       news: false
 
+- id: "session-musicianship-2023"
+  title: "Session Musicianship 2023"
+  events:
+
+    - id: "festa-di-fisica"
+      date: "16 Jun 2023"
+      venue: "Festa di Fisica"
+      stage: false
+      band: "Funky Souls"
+      city: "Catania, Italy"
+      location: "Cittadella Universitaria, Via S. Sofia 64"
+      maps_url: "https://maps.app.goo.gl/CbzNUp4QYZjwr6sA9?g_st=iwb"
+      pictures: false
+      news: false
+
+    - id: "testa-cucita"
+      date: "09 Jun 2023"
+      venue: "Nebula Fest"
+      stage: false
+      band: "Testa Cucita"
+      city: "Catania, Italy"
+      location: "Via Coppola 6"
+      maps_url: "https://maps.app.goo.gl/YfUTVtwKhHStyums9?g_st=iwb"
+      pictures: false
+      news: false
+
+- id: "orpheus-2023"
+  title: "Orpheus 2023"
+  events:
+
+    - id: "orpheus-3"
+      date: "18 Jun 2023"
+      venue: "Orpheus"
+      stage: false
+      band: "Etnapop 2.0"
+      city: "Paternò, Italy"
+      location: "Orpheus Club"
+      maps_url: "https://maps.app.goo.gl/Jimd3FyP6dhwmkFQ9?g_st=iwb"
+      pictures: false
+      news: false
+
+    - id: "orpheus-2"
+      date: "23 Apr 2023"
+      venue: "Orpheus"
+      stage: false
+      band: "Etnapop 2.0"
+      city: "Paternò, Italy"
+      location: "Orpheus Club"
+      maps_url: "https://maps.app.goo.gl/Jimd3FyP6dhwmkFQ9?g_st=iwb"
+      pictures: false
+      news: false
+
+    - id: "orpheus-1"
+      date: "26 Feb 2023"
+      venue: "Orpheus"
+      stage: false
+      band: "Etnapop 2.0"
+      city: "Paternò, Italy"
+      location: "Orpheus Club"
+      maps_url: "https://maps.app.goo.gl/Jimd3FyP6dhwmkFQ9?g_st=iwb"
+      pictures: false
+      news: false
+
 - id: "social-events-2022"
   title: "Social Events 2022"
   events:
+
     - id: "ex-empire"
       date: "17 Dec 2022"
       venue: "Festival dell'Antimafia Sociale - I Cento Balli!"
@@ -260,10 +404,14 @@
       stage: false
       band: "Asphyxia"
       city: "Zafferana Etnea, Italy"
-      location: Parco Extraurbano
+      location: "Parco Extraurbano"
       maps_url: "https://maps.app.goo.gl/wFqLx5NH1yno7hZg8?g_st=iwb"
       pictures: false
       news: false
+
+- id: "summer-time-2022"
+  title: "Summer Time 2022"
+  events:
 
     - id: "pedara-2022"
       date: "05 Sep 2022"
@@ -271,14 +419,14 @@
       stage: false
       band: "Etnapop 2.0"
       city: "Pedara, Italy"
-      location: Piazza Don Giovanni Bosco
+      location: "Piazza Don Giovanni Bosco"
       maps_url: "https://maps.app.goo.gl/PosYPDn7i1pHkKdz6?g_st=iwb"
       pictures: false
       news: false
 
     - id: "risuoni-2022"
       date: "02 Lug 2022"
-      venue: "Risuoni"
+      venue: "Risuoni - Tributes"
       stage: Round
       band: "Etnapop 2.0"
       city: "San Giovanni La Punta, Italy"
