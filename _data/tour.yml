@@ -63,7 +63,7 @@
   title: "Local Contests 2025-2026"
   events:
     - id: "rumori-barocchi"
-      date: "26 Feb 2026"
+      date: "15 Feb 2026"
       venue: "Rumori Barocchi"
       stage: "Selection"
       band: "Metiria"
@@ -203,11 +203,48 @@
       pictures: false
       news: false
 
+- id: "catania-province-2023"
+  title: "Catania & Province 2023"
+  events:
+
+    - id: "orpheus"
+      date: "23 Apr 2023"
+      venue: "Orpheus"
+      stage: false
+      band: "Etnapop 2.0"
+      city: "Paternò, Italy"
+      location: "Orpheus"
+      maps_url: "https://maps.app.goo.gl/inB47HhTZFXrei4i7?g_st=iwb"
+      pictures: false
+      news: false
+
+    - id: "sieben-birreria"
+      date: "29 Mar 2023"
+      venue: "Sieben Birreria"
+      stage: false
+      band: "Asphyxia"
+      city: "Catania, Italy"
+      location: "Via Sant'Euplio"
+      maps_url: "https://maps.app.goo.gl/wpszE4xPuUvQuxtA6?g_st=iwb"
+      pictures: "sieben-birreria"
+      news: false
+    
+    - id: "sketch-urban-cafe"
+      date: "29 Mar 2023"
+      venue: "Sketch Urban Cafè"
+      stage: false
+      band: "Asphyxia"
+      city: "Acireale, Italy"
+      location: "Via Romeo 21"
+      maps_url: "https://maps.app.goo.gl/3gjiz8Zj8iyXCXzs7?g_st=iwb"
+      pictures: "sketch-urban-cafe"
+      news: false
+
 - id: "social-events-2022"
   title: "Social Events 2022"
   events:
     - id: "ex-empire"
-      date: "22 Dec 2022"
+      date: "17 Dec 2022"
       venue: "Festival dell'Antimafia Sociale - I Cento Balli!"
       stage: false
       band: "Asphyxia"
@@ -218,7 +255,7 @@
       news: "ex-empire"
 
     - id: "zafferana"
-      date: "22 Oct 2022"
+      date: "17 Oct 2022"
       venue: "Funky Souls & Asphyxia Live"
       stage: false
       band: "Asphyxia"
@@ -228,9 +265,43 @@
       pictures: false
       news: false
 
+    - id: "pedara-2022"
+      date: "05 Sep 2022"
+      venue: "Festa della Musica di Pedara"
+      stage: false
+      band: "Etnapop 2.0"
+      city: "Pedara, Italy"
+      location: Piazza Don Giovanni Bosco
+      maps_url: "https://maps.app.goo.gl/PosYPDn7i1pHkKdz6?g_st=iwb"
+      pictures: false
+      news: false
+
+    - id: "risuoni-2022"
+      date: "02 Lug 2022"
+      venue: "Risuoni"
+      stage: Round
+      band: "Etnapop 2.0"
+      city: "San Giovanni La Punta, Italy"
+      location: "Forum Le Zagare"
+      maps_url: "https://maps.app.goo.gl/oMgKuzYxxTmadzKa9?g_st=iwb"
+      pictures: "risuoni-2022"
+      news: false
+
 - id: "local-gigs-2020"
-  title: "Local Gigs 2020"
+  title: "Local Gigs 2020 - 2021"
   events:
+
+    - id: "le-piramidi"
+      date: "25 Nov 2021"
+      venue: "Le Piramidi"
+      stage: false
+      band: "Etnapop 2.0"
+      city: "Catania, Italy"
+      location: "Piazzale Candido Cannavò"
+      maps_url: "https://maps.app.goo.gl/SVUQDu2Su3dzn9nn7?g_st=iwb"
+      pictures: "le-piramidi"
+      news: false
+
     - id: "buona-music-fest"
       date: "22 Ago 2020"
       venue: "Buona Music Fest"
