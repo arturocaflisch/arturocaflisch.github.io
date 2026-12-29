@@ -119,7 +119,7 @@
       location: "Teatro Ariston"
       maps_url: "https://maps.app.goo.gl/AyCb4j5U4qgpktzX8"
       pictures: "sanremo-national-finals"
-      news: "sanremo-national-finals"
+      news: "sanremo-national"
 
     - id: "sanremo-interregional"
       date: "2 Aug 2025"
@@ -180,7 +180,7 @@
       location: "Auditorium R. Gervasio"
       maps_url: "https://maps.app.goo.gl/rzUYQ8MGdkSpc1Ww7"
       pictures: "promuovi-la-tua-musica"
-      news: "promuovi-la-tua-musica"
+      news: false
 
     - id: "disummer-2024"
       date: "05 Oct 2024"

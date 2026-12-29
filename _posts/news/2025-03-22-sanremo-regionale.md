@@ -6,7 +6,7 @@ cover_image: "files/news_pictures/Sanremo Regionale.jpg"
 source: "Sanremo Rock & Trend Festival"
 author: Mirco Fantauzzi
 source_url: "https://www.sanremorock.it/i-metiria-a-sanremo-rock-e-trend-38-edizione"
-news_id: "promuovi-la-tua-musica"
+news_id: "sanremo-regional"
 youtube_id: false
 type: "news"
 ---
