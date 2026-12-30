@@ -4,49 +4,45 @@
 # sLandscape is used for horizontal pictures (PC view), while portrait is used for vertical ones (mobile view). 
 
 # Vertical Pictures (Mobile view, portrait orientation)
-- file: 1_ver.JPG
+- file: 1_ver.jpg
   orientation: portrait
-- file: 2_ver.JPG
+- file: 2_ver.jpg
   orientation: portrait
-- file: 3_ver.JPG
+- file: 3_ver.jpg
   orientation: portrait
-- file: 4_ver.JPG
+- file: 4_ver.jpg
   orientation: portrait
-- file: 5_ver.JPG
+- file: 5_ver.jpg
   orientation: portrait
-- file: 6_ver.jpeg
+- file: 6_ver.jpg
   orientation: portrait
-- file: 7_ver.jpeg
+- file: 7_ver.jpg
   orientation: portrait
-- file: 8_ver.JPG
+- file: 8_ver.jpg
   orientation: portrait
-- file: 9_ver.JPG
+- file: 9_ver.jpg
   orientation: portrait
-- file: 10_ver.JPG
+- file: 10_ver.jpg
   orientation: portrait
 
 # Horizontal pictures (PC view, landscape orientation)
-- file: 1.JPG
+- file: 1.jpg
   orientation: landscape
-- file: 2.jpeg
+- file: 2.jpg
   orientation: landscape
-- file: 3.jpeg
+- file: 3.jpg
   orientation: landscape
-- file: 4.JPG
+- file: 4.jpg
   orientation: landscape
-- file: 5.JPG
+- file: 5.jpg
   orientation: landscape
-- file: 6.JPG
+- file: 6.jpg
   orientation: landscape
-- file: 7.JPG
+- file: 7.jpg
   orientation: landscape
-- file: 8.JPG
+- file: 8.jpg
   orientation: landscape
-- file: 9.jpeg
+- file: 9.jpg
   orientation: landscape
-- file: 10.JPG
-  orientation: landscape
-- file: 11.JPG
-  orientation: landscape
-- file: 12.JPG
+- file: 10.jpg
   orientation: landscape
