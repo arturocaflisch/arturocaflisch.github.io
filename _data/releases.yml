@@ -120,6 +120,18 @@
           url: "https://tidal.com/playlist/8ca23e09-f601-49b1-8821-cc045e9d262b"
           icon: "fa-tidal"
 
+    - id: "power-of-metal-playlist"
+      title:  <h1>Power of Metal</h1>
+      band:   Metiria
+      main_link: "https://open.spotify.com/playlist/7de0UWxDGJjtXgumh7J1s2?fbclid=IwZnRzaAWh1EdleHRuA2FlbQIxMQBwZG9mBWZkaWQWUVFFhwpBzffuTmSrqTb-IMZjh8TyL3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR8fjyeRpCEFw-JzkhHeUEu24O1Pdcf4xkctKoS8YsCi4jfZvfo3L5EXb7zEjw_aem_Ogcxcyqgwh2tO31ShHSSSA"
+      cover_image: "files/covers/Power of Metal.jpeg"
+      platforms:
+        # Spotify
+        - name: "Spotify"
+          url: "https://open.spotify.com/playlist/7de0UWxDGJjtXgumh7J1s2?fbclid=IwZnRzaAWh1EdleHRuA2FlbQIxMQBwZG9mBWZkaWQWUVFFhwpBzffuTmSrqTb-IMZjh8TyL3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR8fjyeRpCEFw-JzkhHeUEu24O1Pdcf4xkctKoS8YsCi4jfZvfo3L5EXb7zEjw_aem_Ogcxcyqgwh2tO31ShHSSSA"
+          icon: "fa-spotify"
+
+
 - category_id: "articles"
   category_title: "Articles"
   items:
