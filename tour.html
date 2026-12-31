@@ -65,6 +65,13 @@ custom_js: tour.js
                                         <a href="{{ target_news.url | relative_url }}" aria-label="News"><i class="fas fa-newspaper"></i></a>
                                         {% endif %}
                                     {% endif %}
+
+                                    <!-- Links to a specific release item -->
+                                    {% if event.releases %}
+                                        <a href="{{ '/releases.html' | relative_url }}#{{ event.releases }}" aria-label="Release" title="View release">
+                                            <i class="fas fa-compact-disc"></i>
+                                        </a>
+                                    {% endif %}
                                 </div>
                             </div>
                             {% endfor %}

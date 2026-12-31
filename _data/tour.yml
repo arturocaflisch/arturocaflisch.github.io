@@ -11,6 +11,7 @@
       maps_url: "https://maps.app.goo.gl/HsU8Upbc5fvmJ7776"
       pictures: "music-contest"
       news: false
+      releases: false
 
     - id: "rumori-barocchi"
       date: "1 May 2026"
@@ -22,6 +23,7 @@
       maps_url: "https://maps.app.goo.gl/hgbY4nFWThqTuWbr6?g_st=iwb"
       pictures: "rumori-barocchi"
       news: false
+      releases: false
 
     - id: "rumori-barocchi"
       date: "15 Feb 2026"
@@ -33,6 +35,7 @@
       maps_url: "https://maps.app.goo.gl/mYgL7CCgNYFNHJcr6"
       pictures: "shooting-feclab"
       news: false
+      releases: false
 
 - id: "san-marino-song-contest-2026"
   title: "San Marino Song Contest 2026"
@@ -47,6 +50,7 @@
       maps_url: "https://maps.app.goo.gl/reBuXg7GseZpxQzSA"
       pictures: "san-marino-semifinals"
       news: "san-marino-2026"
+      releases: false
 
     - id: "dreaming-san-marino-stage"
       date: "14 Feb 2026"
@@ -58,6 +62,7 @@
       maps_url: "https://maps.app.goo.gl/wnFuJgcAk4uSpk9F9"
       pictures: "dreaming-san-marino-stage"
       news: "san-marino-semifinals"
+      releases: false
 
     - id: "dreaming-san-marino-casting"
       date: "1 Feb 2026"
@@ -69,6 +74,7 @@
       maps_url: "https://maps.app.goo.gl/1jMPmpoJJoMgo5hH9"
       pictures: "dreaming-san-marino-casting"
       news: false
+      releases: "dreaming-sanmarino-playlist"
 
 - id: "local-contests-2026"
   title: "Local Contests 2025-2026"
@@ -84,6 +90,7 @@
       maps_url: "https://maps.app.goo.gl/gVZ8KvWUXGbyVe3r5"
       pictures: "disummer-2025"
       news: false
+      releases: false
 
     - id: "risuoni-2025"
       date: "28 Sep 2025"
@@ -95,6 +102,7 @@
       maps_url: "https://maps.app.goo.gl/vJDd5FCSAQmj1eVs6"
       pictures: "risuoni-2025"
       news: false
+      releases: false
 
     - id: "risuoni-2025"
       date: "27 Sep 2025"
@@ -106,6 +114,7 @@
       maps_url: "https://maps.app.goo.gl/vJDd5FCSAQmj1eVs6"
       pictures: false
       news: false
+      releases: false
 
 - id: "sanremo-rock-2025"
   title: "Sanremo Rock 2025"
@@ -120,6 +129,7 @@
       maps_url: "https://maps.app.goo.gl/AyCb4j5U4qgpktzX8"
       pictures: "sanremo-national-finals"
       news: "sanremo-national"
+      releases: false
 
     - id: "sanremo-interregional"
       date: "2 Aug 2025"
@@ -131,6 +141,7 @@
       maps_url: "https://maps.app.goo.gl/hWr8bz5tbxLbmW4w8"
       pictures: "sanremo-interregional"
       news: false
+      releases: false
 
     - id: "sanremo-regional"
       date: "1 Aug 2025"
@@ -142,6 +153,7 @@
       maps_url: "https://maps.app.goo.gl/hWr8bz5tbxLbmW4w8"
       pictures: false
       news: "sanremo-regional"
+      releases: false
 
 - id: "rock-festivals-2025"
   title: "Rock Festivals 2025"
@@ -156,6 +168,7 @@
       maps_url: "https://maps.app.goo.gl/yZwDKqH7MVKQUpeU7"
       pictures: false
       news: false
+      releases: false
 
     - id: "saturn-and-metiria-live"
       date: "9 Apr 2025"
@@ -167,6 +180,7 @@
       maps_url: "https://maps.app.goo.gl/7s5jUxXdVppVVjj9A"
       pictures: "saturn-and-metiria-live"
       news: false
+      releases: false
 
 - id: "south-italy-2024"
   title: "South Italy 2024"
@@ -181,6 +195,7 @@
       maps_url: "https://maps.app.goo.gl/rzUYQ8MGdkSpc1Ww7"
       pictures: "promuovi-la-tua-musica"
       news: false
+      releases: false
 
     - id: "disummer-2024"
       date: "05 Oct 2024"
@@ -192,6 +207,7 @@
       maps_url: "https://maps.app.goo.gl/qouDv2f536heJ8zF7"
       pictures: "disummer-2024"
       news: false
+      releases: false
 
 - id: "local-contests-2024"
   title: "Local Contests 2024"
@@ -207,6 +223,7 @@
       maps_url: "https://maps.app.goo.gl/Ur9HawKMX2EyJoLW8?g_st=iwb"
       pictures: "risuoni-2024"
       news: false
+      releases: false
 
     - id: "risuoni-round-2024"
       date: "03 Sept 2024"
@@ -218,7 +235,7 @@
       maps_url: "https://maps.app.goo.gl/Ur9HawKMX2EyJoLW8?g_st=iwb"
       pictures: false
       news: false
-
+      releases: false
 
     - id: "risuoni-round-2024"
       date: "31 Ago 2024"
@@ -230,6 +247,7 @@
       maps_url: "https://maps.app.goo.gl/Ur9HawKMX2EyJoLW8?g_st=iwb"
       pictures: false
       news: false
+      releases: false
 
 - id: "associations-2023"
   title: "Associations 2023"
@@ -245,6 +263,7 @@
       maps_url: "https://maps.app.goo.gl/fLnDkkFkoS3dhNzf8?g_st=iwb"
       pictures: false
       news: false
+      releases: false
 
     - id: "circolo-svizzero"
       date: "13 Oct 2023"
@@ -256,6 +275,7 @@
       maps_url: "https://maps.app.goo.gl/maNpYvCdvT2nyFMm8?g_st=iwb"
       pictures: false
       news: false
+      releases: false
 
 - id: "etna-villages-2023"
   title: "Etna Villages 2023"
@@ -271,6 +291,7 @@
       maps_url: "https://maps.app.goo.gl/2SMGbTumgERHAJvb9?g_st=iwb"
       pictures: false
       news: false
+      releases: false
 
     - id: "pedara-2023"
       date: "26 Aug 2023"
@@ -282,6 +303,7 @@
       maps_url: "https://maps.app.goo.gl/h7xr1EAGES1Ce9AD7?g_st=iwb"
       pictures: false
       news: false
+      releases: false
 
     - id: "risuoni-round-2023"
       date: "07 Jul 2023"
@@ -293,6 +315,7 @@
       maps_url: "https://maps.app.goo.gl/oMgKuzYxxTmadzKa9?g_st=iwb"
       pictures: false
       news: false
+      releases: false
 
 - id: "catania-province-2023"
   title: "Catania & Province 2023 - 2024"
@@ -308,6 +331,7 @@
       maps_url: "https://maps.app.goo.gl/wpszE4xPuUvQuxtA6?g_st=iwb"
       pictures: "sieben-birreria"
       news: false
+      releases: false
 
     - id: "sketch-urban-cafe"
       date: "02 Feb 2023"
@@ -319,6 +343,7 @@
       maps_url: "https://maps.app.goo.gl/3gjiz8Zj8iyXCXzs7?g_st=iwb"
       pictures: "sketch-urban-cafe"
       news: false
+      releases: false
 
 - id: "session-musicianship-2023"
   title: "Session Musicianship 2023"
@@ -334,6 +359,7 @@
       maps_url: "https://maps.app.goo.gl/CbzNUp4QYZjwr6sA9?g_st=iwb"
       pictures: false
       news: false
+      releases: false
 
     - id: "testa-cucita"
       date: "09 Jun 2023"
@@ -345,6 +371,7 @@
       maps_url: "https://maps.app.goo.gl/YfUTVtwKhHStyums9?g_st=iwb"
       pictures: false
       news: false
+      releases: false
 
 - id: "orpheus-2023"
   title: "Orpheus 2023"
@@ -360,6 +387,7 @@
       maps_url: "https://maps.app.goo.gl/Jimd3FyP6dhwmkFQ9?g_st=iwb"
       pictures: false
       news: false
+      releases: false
 
     - id: "orpheus-2"
       date: "23 Apr 2023"
@@ -371,6 +399,7 @@
       maps_url: "https://maps.app.goo.gl/Jimd3FyP6dhwmkFQ9?g_st=iwb"
       pictures: false
       news: false
+      releases: false
 
     - id: "orpheus-1"
       date: "26 Feb 2023"
@@ -382,6 +411,7 @@
       maps_url: "https://maps.app.goo.gl/Jimd3FyP6dhwmkFQ9?g_st=iwb"
       pictures: false
       news: false
+      releases: false
 
 - id: "social-events-2022"
   title: "Social Events 2022"
@@ -397,6 +427,7 @@
       maps_url: "https://maps.app.goo.gl/xzgd8A6rx3qxi2NT6?g_st=iwb"
       pictures: "ex-empire"
       news: "ex-empire"
+      releases: false
 
     - id: "zafferana"
       date: "17 Oct 2022"
@@ -408,6 +439,7 @@
       maps_url: "https://maps.app.goo.gl/wFqLx5NH1yno7hZg8?g_st=iwb"
       pictures: false
       news: false
+      releases: false
 
 - id: "summer-time-2022"
   title: "Summer Time 2022"
@@ -423,6 +455,7 @@
       maps_url: "https://maps.app.goo.gl/PosYPDn7i1pHkKdz6?g_st=iwb"
       pictures: false
       news: false
+      releases: false
 
     - id: "risuoni-2022"
       date: "02 Lug 2022"
@@ -434,6 +467,7 @@
       maps_url: "https://maps.app.goo.gl/oMgKuzYxxTmadzKa9?g_st=iwb"
       pictures: "risuoni-2022"
       news: false
+      releases: false
 
 - id: "local-gigs-2020"
   title: "Local Gigs 2020 - 2021"
@@ -449,6 +483,7 @@
       maps_url: "https://maps.app.goo.gl/SVUQDu2Su3dzn9nn7?g_st=iwb"
       pictures: "le-piramidi"
       news: false
+      releases: false
 
     - id: "buona-music-fest"
       date: "22 Ago 2020"
@@ -460,3 +495,4 @@
       maps_url: "https://maps.app.goo.gl/inB47HhTZFXrei4i7?g_st=iwb"
       pictures: "buona-music-fest"
       news: false
+      releases: false
