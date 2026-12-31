@@ -50,7 +50,7 @@
       maps_url: "https://maps.app.goo.gl/reBuXg7GseZpxQzSA"
       pictures: "san-marino-semifinals"
       news: "san-marino-2026"
-      releases: false
+      releases: "sanmarino-eurovision-playlist"
 
     - id: "dreaming-san-marino-stage"
       date: "14 Feb 2026"
@@ -62,7 +62,7 @@
       maps_url: "https://maps.app.goo.gl/wnFuJgcAk4uSpk9F9"
       pictures: "dreaming-san-marino-stage"
       news: "san-marino-semifinals"
-      releases: false
+      releases: "san-marino-2026-playlist"
 
     - id: "dreaming-san-marino-casting"
       date: "1 Feb 2026"
@@ -129,7 +129,7 @@
       maps_url: "https://maps.app.goo.gl/AyCb4j5U4qgpktzX8"
       pictures: "sanremo-national-finals"
       news: "sanremo-national"
-      releases: false
+      releases: "sorrow"
 
     - id: "sanremo-interregional"
       date: "2 Aug 2025"

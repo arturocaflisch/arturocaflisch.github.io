@@ -132,17 +132,6 @@
           url: "https://tidal.com/playlist/8ca23e09-f601-49b1-8821-cc045e9d262b"
           icon: "fa-tidal"
 
-    - id: "sanmarino-dreaming-playlist"
-      title:  <h1>SM Dreaming Sanmarino Song Contest 2026</h1>
-      band:   Metiria
-      main_link: "https://open.spotify.com/playlist/6AgJEbfFYz6THU4rOCyPxG"
-      cover_image: "files/covers/Sanmarino Dreaming.jpeg"
-      platforms:
-        # Spotify
-        - name: "Spotify"
-          url: "https://open.spotify.com/playlist/6AgJEbfFYz6THU4rOCyPxG"
-          icon: "fa-spotify"
-
     - id: "dreaming-sanmarino-playlist"
       title:  <h1>Dreaming Sanmarino Song Contest 2026 SM</h1>
       band:   Metiria
@@ -152,6 +141,17 @@
         # Spotify
         - name: "Spotify"
           url: "https://open.spotify.com/playlist/4RymgSGwGitUHPn7YZef7D"
+          icon: "fa-spotify"
+
+    - id: "sanmarino-dreaming-playlist"
+      title:  <h1>SM Dreaming Sanmarino Song Contest 2026</h1>
+      band:   Metiria
+      main_link: "https://open.spotify.com/playlist/6AgJEbfFYz6THU4rOCyPxG"
+      cover_image: "files/covers/Sanmarino Dreaming.jpeg"
+      platforms:
+        # Spotify
+        - name: "Spotify"
+          url: "https://open.spotify.com/playlist/6AgJEbfFYz6THU4rOCyPxG"
           icon: "fa-spotify"
 
     - id: "news-of-the-world-playlist"
