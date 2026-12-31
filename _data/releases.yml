@@ -93,6 +93,18 @@
 - category_id: "playlists"
   category_title: "Playlists"
   items:
+
+    - id: "sanmarino-eurovision-playlist"
+      title:  <h1>SanMarino for Eurovision Song Contest 2026</h1>
+      band:   Metiria
+      main_link: "https://open.spotify.com/playlist/7av8rWzyDLKh3tyQQqk7rx"
+      cover_image: "files/covers/Sanmarino Eurovision.jpeg"
+      platforms:
+        # Spotify
+        - name: "Spotify"
+          url: "https://open.spotify.com/playlist/7av8rWzyDLKh3tyQQqk7rx"
+          icon: "fa-spotify"
+
     - id: "san-marino-2026-playlist"
       title:  <h1>Sanmarino Song Contest 2026</h1>
       band:   Metiria
@@ -120,6 +132,40 @@
           url: "https://tidal.com/playlist/8ca23e09-f601-49b1-8821-cc045e9d262b"
           icon: "fa-tidal"
 
+    - id: "sanmarino-dreaming-playlist"
+      title:  <h1>SM Dreaming Sanmarino Song Contest 2026</h1>
+      band:   Metiria
+      main_link: "https://open.spotify.com/playlist/6AgJEbfFYz6THU4rOCyPxG"
+      cover_image: "files/covers/Sanmarino Dreaming.jpeg"
+      platforms:
+        # Spotify
+        - name: "Spotify"
+          url: "https://open.spotify.com/playlist/6AgJEbfFYz6THU4rOCyPxG"
+          icon: "fa-spotify"
+
+    - id: "dreaming-sanmarino-playlist"
+      title:  <h1>Dreaming Sanmarino Song Contest 2026 SM</h1>
+      band:   Metiria
+      main_link: "https://open.spotify.com/playlist/4RymgSGwGitUHPn7YZef7D"
+      cover_image: "files/covers/Dreaming Sanmarino.jpeg"
+      platforms:
+        # Spotify
+        - name: "Spotify"
+          url: "https://open.spotify.com/playlist/4RymgSGwGitUHPn7YZef7D"
+          icon: "fa-spotify"
+
+    - id: "news-of-the-world-playlist"
+      title:  <h1>News of the World - Rock 2026</h1>
+      band:   Metiria
+      main_link: "https://open.spotify.com/playlist/5ahfi0DeCfnarFgTxapI6O?go=1&sp_cid=88da7845aba3171612c710940007de4a&utm_source=embed_player_p&utm_medium=desktop&nd=1&dlsi=21f0cf44756a420f"
+      cover_image: "files/covers/News of the World.jpeg"
+      platforms:
+        # Spotify
+        - name: "Spotify"
+          url: "https://open.spotify.com/playlist/5ahfi0DeCfnarFgTxapI6O?go=1&sp_cid=88da7845aba3171612c710940007de4a&utm_source=embed_player_p&utm_medium=desktop&nd=1&dlsi=21f0cf44756a420f"
+          icon: "fa-spotify"
+
+
     - id: "power-of-metal-playlist"
       title:  <h1>Power of Metal</h1>
       band:   Metiria
@@ -131,6 +177,27 @@
           url: "https://open.spotify.com/playlist/7de0UWxDGJjtXgumh7J1s2?fbclid=IwZnRzaAWh1EdleHRuA2FlbQIxMQBwZG9mBWZkaWQWUVFFhwpBzffuTmSrqTb-IMZjh8TyL3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR8fjyeRpCEFw-JzkhHeUEu24O1Pdcf4xkctKoS8YsCi4jfZvfo3L5EXb7zEjw_aem_Ogcxcyqgwh2tO31ShHSSSA"
           icon: "fa-spotify"
 
+    - id: "women-of-prog-playlist"
+      title:  <h1>Women of Prog</h1>
+      band:   Metiria
+      main_link: "https://open.spotify.com/playlist/2Mv7tKvLLrIsiJREsckO1A"
+      cover_image: "files/covers/Women of Prog.jpeg"
+      platforms:
+        # Spotify
+        - name: "Spotify"
+          url: "https://open.spotify.com/playlist/2Mv7tKvLLrIsiJREsckO1A"
+          icon: "fa-spotify"
+
+    - id: "theo-and-friends-playlist"
+      title:  <h1>THEO & Friends</h1>
+      band:   Metiria
+      main_link: "https://open.spotify.com/playlist/04aeWUx2IIUvpvkTgcB6AF"
+      cover_image: "files/covers/THEO & Friends.jpeg"
+      platforms:
+        # Spotify
+        - name: "Spotify"
+          url: "https://open.spotify.com/playlist/04aeWUx2IIUvpvkTgcB6AF"
+          icon: "fa-spotify"
 
 - category_id: "articles"
   category_title: "Articles"
