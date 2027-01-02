@@ -6,43 +6,7 @@
 # Vertical Pictures (Mobile view, portrait orientation)
 - file: 1_ver.jpg
   orientation: portrait
-- file: 2_ver.jpg
-  orientation: portrait
-- file: 3_ver.jpg
-  orientation: portrait
-- file: 4_ver.jpg
-  orientation: portrait
-- file: 5_ver.jpg
-  orientation: portrait
-- file: 6_ver.jpg
-  orientation: portrait
-- file: 7_ver.jpg
-  orientation: portrait
-- file: 8_ver.jpg
-  orientation: portrait
-- file: 9_ver.jpg
-  orientation: portrait
-- file: 10_ver.jpg
-  orientation: portrait
 
 # Horizontal pictures (PC view, landscape orientation)
 - file: 1.jpg
-  orientation: landscape
-- file: 2.jpg
-  orientation: landscape
-- file: 3.jpg
-  orientation: landscape
-- file: 4.jpg
-  orientation: landscape
-- file: 5.jpg
-  orientation: landscape
-- file: 6.jpg
-  orientation: landscape
-- file: 7.jpg
-  orientation: landscape
-- file: 8.jpg
-  orientation: landscape
-- file: 9.jpg
-  orientation: landscape
-- file: 10.jpg
   orientation: landscape
